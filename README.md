@@ -1,7 +1,5 @@
 # Deep Rock Galactic — No Ice & Fire Death VFX
 
-![No Ice & Fire Death VFX Cover](dist/modio_cover.png)
-
 A pure client-side asset-replacement `.pak` mod for **Deep Rock Galactic Season 7** (Steam build `27284476`, Unreal Engine `4.27.2`) that removes enemy **frozen shatter** and **fire / burn / cooked death** particle VFX while keeping essential combat readability cues intact.
 
 - Zero Blueprint or UE4SS dependencies
@@ -10,26 +8,25 @@ A pure client-side asset-replacement `.pak` mod for **Deep Rock Galactic Season 
 
 ---
 
-## Downloads / Ready-to-Use Files
+## Downloads
 
-| File | Purpose |
-|------|---------|
-| [`dist/NoIceFireDeathVFX_P.pak`](dist/NoIceFireDeathVFX_P.pak) | Ready-to-use Unreal Engine 4.27 patch PAK (`19,064` bytes, Zlib-compressed, PAK V11) |
-| [`dist/NoIceFireDeathVFX-v1.0.0.zip`](dist/NoIceFireDeathVFX-v1.0.0.zip) | Standard Mint / mod.io archive containing `NoIceFireDeathVFX_P.pak` at root |
-| [`dist/SHA256SUMS.txt`](dist/SHA256SUMS.txt) | SHA-256 checksums for `.pak` and `.zip` |
-| [`dist/modio_cover.png`](dist/modio_cover.png) | 16:9 cover image (`1344 × 756` PNG) ready for mod.io |
+Pre-built binaries are not tracked in git. Grab the ready-to-use files from the [GitHub Releases](https://github.com/mola-111/drg-no-ice-fire-death-vfx/releases) page, or generate them locally into `dist/` by running `./build.sh`:
+
+- `NoIceFireDeathVFX_P.pak` — Ready-to-use Unreal Engine 4.27 patch PAK (`19,064` bytes, Zlib-compressed, PAK V11)
+- `NoIceFireDeathVFX-v1.0.0.zip` — Standard Mint / mod.io archive containing `NoIceFireDeathVFX_P.pak` at root
+- `SHA256SUMS.txt` — SHA-256 checksums for `.pak` and `.zip`
 
 ---
 
 ## Installation
 
 ### Option A: Mint (Recommended)
-1. Download `dist/NoIceFireDeathVFX_P.pak` or `dist/NoIceFireDeathVFX-v1.0.0.zip`.
+1. Download `NoIceFireDeathVFX_P.pak` or `NoIceFireDeathVFX-v1.0.0.zip` (from Releases or your local `dist/` build output).
 2. Drag and drop the `.pak` or `.zip` directly into **Mint** (*Add mods...*).
 3. Close Deep Rock Galactic and click **Install mods**.
 
 ### Option B: Manual Local Install
-Copy `dist/NoIceFireDeathVFX_P.pak` into your Deep Rock Galactic installation folder:
+Copy `NoIceFireDeathVFX_P.pak` into your Deep Rock Galactic installation folder:
 
 ```text
 <Steam>/steamapps/common/Deep Rock Galactic/FSD/Content/Paks/NoIceFireDeathVFX_P.pak
@@ -38,7 +35,7 @@ Copy `dist/NoIceFireDeathVFX_P.pak` into your Deep Rock Galactic installation fo
 > Keep the `_P` suffix at the end of the filename so Unreal Engine loads it as a higher-priority patch PAK over the base game archive.
 
 ### Option C: mod.io
-Upload `dist/NoIceFireDeathVFX-v1.0.0.zip` (which contains only `NoIceFireDeathVFX_P.pak` at the archive root) along with `dist/modio_cover.png` as the 16:9 logo/cover image. Recommended category: **Visual** (**Verified**).
+Upload `NoIceFireDeathVFX-v1.0.0.zip` (which contains only `NoIceFireDeathVFX_P.pak` at the archive root) along with your cover image. Recommended category: **Visual** (**Verified**).
 
 ---
 

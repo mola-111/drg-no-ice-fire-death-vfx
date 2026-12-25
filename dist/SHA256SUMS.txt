@@ -1,2 +1,0 @@
-32cdf3ae35a904e96ad1575f0f007a3b2e51d807a48a9a76be3166a256b974cf  NoIceFireDeathVFX_P.pak
-66ed09a3e62be32f19fded958fce1220aace9ad86cc2d389c4cfb6a4e6158586  NoIceFireDeathVFX-v1.0.0.zip
