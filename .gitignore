@@ -1,0 +1,13 @@
+# Build outputs & intermediate staging
+build/
+src/*/bin/
+src/*/obj/
+
+# Third-party toolchains, cloned dependencies, and DRG reference dumps (never commit)
+tools/
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vs/
+*.user

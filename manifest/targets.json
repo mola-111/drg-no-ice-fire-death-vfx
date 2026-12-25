@@ -1,0 +1,120 @@
+{
+  "modName": "NoIceFireDeathVFX",
+  "version": "1.0.0",
+  "game": "Deep Rock Galactic",
+  "season": "Season 7",
+  "buildId": "27284476",
+  "ueVersion": "VER_UE4_27",
+  "targets": [
+    {
+      "id": "P_FrozenDie",
+      "category": "frozen_shatter",
+      "defaultEnabled": true,
+      "class": "ParticleSystem",
+      "contentPath": "FSD/Content/GameElements/PawnAffliction/EnemyEffects/Frozen/P_FrozenDie",
+      "packagePath": "/Game/GameElements/PawnAffliction/EnemyEffects/Frozen/P_FrozenDie",
+      "description": "Main frozen enemy shatter death explosion (UDeathComponent::FrozenDeathParticles)"
+    },
+    {
+      "id": "P_FrozendetonatorDeath",
+      "category": "frozen_shatter",
+      "defaultEnabled": true,
+      "class": "ParticleSystem",
+      "contentPath": "FSD/Content/GameElements/PawnAffliction/EnemyEffects/Frozen/P_FrozendetonatorDeath",
+      "packagePath": "/Game/GameElements/PawnAffliction/EnemyEffects/Frozen/P_FrozendetonatorDeath",
+      "description": "Frozen Bulk/Crassus Detonator shatter death burst"
+    },
+    {
+      "id": "P_IceBreak_Medium",
+      "category": "frozen_shatter",
+      "defaultEnabled": true,
+      "class": "ParticleSystem",
+      "contentPath": "FSD/Content/GameElements/PawnAffliction/EnemyEffects/Frozen/P_IceBreak_Medium",
+      "packagePath": "/Game/GameElements/PawnAffliction/EnemyEffects/Frozen/P_IceBreak_Medium",
+      "description": "Ice chunk break/shatter burst (UAfflictionSettings::FrozenScaledMeshAffliction.EndParticles)"
+    },
+    {
+      "id": "P_Frozen_Impact",
+      "category": "frozen_shatter",
+      "defaultEnabled": true,
+      "class": "ParticleSystem",
+      "contentPath": "FSD/Content/Art/FromPersonalFolders/P_Frozen_Impact",
+      "packagePath": "/Game/Art/FromPersonalFolders/P_Frozen_Impact",
+      "description": "Frozen enemy hit/drill/shatter impact shards and smoke (PM_*Frozen)"
+    },
+    {
+      "id": "P_FrozenDeath_FlyingBug",
+      "category": "frozen_shatter",
+      "defaultEnabled": true,
+      "class": "ParticleSystem",
+      "contentPath": "FSD/Content/Enemies/FlyingBug/Afflictions/P_FrozenDeath_FlyingBug",
+      "packagePath": "/Game/Enemies/FlyingBug/Afflictions/P_FrozenDeath_FlyingBug",
+      "description": "Mactera / flying enemies frozen shatter death (UFrozenPawnImpactComponent::FrozenDeathParticles)"
+    },
+    {
+      "id": "P_FrozenDeath_Spider_Small",
+      "category": "frozen_shatter",
+      "defaultEnabled": true,
+      "class": "ParticleSystem",
+      "contentPath": "FSD/Content/Enemies/Spider/Afflictions/P_FrozenDeath_Spider_Small",
+      "packagePath": "/Game/Enemies/Spider/Afflictions/P_FrozenDeath_Spider_Small",
+      "description": "Glyphid Swarmer / small spider frozen shatter death"
+    },
+    {
+      "id": "P_FrozenDeath_EnemySpawner",
+      "category": "frozen_shatter",
+      "defaultEnabled": true,
+      "class": "ParticleSystem",
+      "contentPath": "FSD/Content/Enemies/EnemySpawner/Afflictions/P_FrozenDeath_EnemySpawner",
+      "packagePath": "/Game/Enemies/EnemySpawner/Afflictions/P_FrozenDeath_EnemySpawner",
+      "description": "Brood Nexus / enemy spawner frozen shatter death"
+    },
+    {
+      "id": "P_FrozenDeath_Scrab",
+      "category": "frozen_shatter",
+      "defaultEnabled": true,
+      "class": "ParticleSystem",
+      "contentPath": "FSD/Content/Enemies/Ossiran/Afflictions/P_FrozenDeath_Scrab",
+      "packagePath": "/Game/Enemies/Ossiran/Afflictions/P_FrozenDeath_Scrab",
+      "description": "Season 7 Ossiran Scrab frozen shatter death"
+    },
+    {
+      "id": "NS_BurnUpDeath",
+      "category": "fire_death",
+      "defaultEnabled": true,
+      "class": "NiagaraSystem",
+      "contentPath": "FSD/Content/Enemies/Spider/Particles/NS_BurnUpDeath",
+      "packagePath": "/Game/Enemies/Spider/Particles/NS_BurnUpDeath",
+      "description": "Enemy burning-death ash and evaporation particle system (EDeathType::Burned)"
+    },
+    {
+      "id": "NS_Cooked_Death",
+      "category": "fire_death",
+      "subcategory": "cooked",
+      "defaultEnabled": true,
+      "class": "NiagaraSystem",
+      "contentPath": "FSD/Content/GameElements/PawnAffliction/EnemyEffects/Cooked/NS_Cooked_Death",
+      "packagePath": "/Game/GameElements/PawnAffliction/EnemyEffects/Cooked/NS_Cooked_Death",
+      "description": "Enemy thermal/cooked death disintegration particle system (UDeathComponent::CookedDeathParticles)"
+    },
+    {
+      "id": "NS_Crawler_Cooked_Death",
+      "category": "fire_death",
+      "subcategory": "cooked",
+      "defaultEnabled": true,
+      "class": "NiagaraSystem",
+      "contentPath": "FSD/Content/Enemies/Crawler/NS_Crawler_Cooked_Death",
+      "packagePath": "/Game/Enemies/Crawler/NS_Crawler_Cooked_Death",
+      "description": "Core Spawn Crawler cooked/thermal death disintegration particle system"
+    },
+    {
+      "id": "P_Freeze_Medium",
+      "category": "freeze_start",
+      "defaultEnabled": false,
+      "class": "ParticleSystem",
+      "contentPath": "FSD/Content/GameElements/PawnAffliction/EnemyEffects/Frozen/P_Freeze_Medium",
+      "packagePath": "/Game/GameElements/PawnAffliction/EnemyEffects/Frozen/P_Freeze_Medium",
+      "description": "Optional: freeze-onset mist burst (disabled by default so freeze state remains readable)"
+    }
+  ]
+}
